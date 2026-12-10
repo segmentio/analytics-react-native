@@ -1,0 +1,5 @@
+review_context:
+  files:
+    - CONTRIBUTING.md
+    - RELEASING.md
+    - .claude/rules/eng-automated-reviews.md
